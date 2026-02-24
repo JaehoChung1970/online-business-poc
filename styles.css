@@ -1,0 +1,12 @@
+:root{--maxw:780px;--accent:#2b6cb0}
+*{box-sizing:border-box}body{font-family:Inter,system-ui,Arial,sans-serif;line-height:1.5;margin:0;padding:40px;background:#f7f9fc;color:#0b1220}
+.wrap{max-width:var(--maxw);margin:0 auto;background:white;padding:36px;border-radius:8px;box-shadow:0 6px 24px rgba(12,18,30,0.06)}
+h1{font-size:28px;margin:0 0 8px}
+.subtitle{color:#334155;margin-top:0}
+.benefits{padding-left:1.15rem;color:#0f172a}
+.form{margin-top:18px;display:flex;gap:8px}
+.form input[type="email"]{flex:1;padding:10px;border:1px solid #e6edf3;border-radius:6px}
+.form button{background:var(--accent);color:white;border:none;padding:10px 16px;border-radius:6px;cursor:pointer}
+.hint{font-size:13px;color:#6b7280;margin-top:10px}
+footer{margin-top:22px;color:#9ca3af}
+.sr-only{position:absolute;left:-9999px}

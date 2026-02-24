@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>제품명 — 곧 런칭(온라인 비즈니스 PoC)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>간단하고 자동화된 솔루션으로 시간을 절약하세요</h1>
+    <p class="subtitle">짧은 설명 — 누가, 무엇을, 왜 얻는가를 한 줄로.</p>
+
+    <ul class="benefits">
+      <li>자동 콘텐츠 생성으로 시간 절약</li>
+      <li>간단한 설치로 빠른 시작</li>
+      <li>자동 이메일 캡처 + 자동 응답 가능</li>
+    </ul>
+
+    <!-- 기본: Formspree 사용 (action에 실제 form id를 넣으세요) -->
+    <form id="signup" class="form" action="https://formspree.io/f/{your-form-id}" method="POST">
+      <label for="email" class="sr-only">이메일</label>
+      <input id="email" type="email" name="email" placeholder="you@example.com" required>
+      <input type="hidden" name="_subject" value="New subscriber">
+      <button type="submit">뉴스레터/웨이트리스트 가입</button>
+    </form>
+
+    <p class="hint">또는 Netlify Forms를 사용하려면 <code>action</code>을 삭제하고 <code>data-netlify="true"</code>를 폼에 추가하세요.</p>
+
+    <div id="msg" aria-live="polite"></div>
+
+    <footer>
+      <small>PoC — 만든이: Chatbotshowcase</small>
+    </footer>
+  </main>
+
+  <script>
+  // 폼 제출 후 간단한 피드백 (클라이언트 단)
+  document.getElementById('signup').addEventListener('submit', function(e){
+    // 기본 동작은 유지(서버/폼 서비스로 전송), 사용자에게 간단 메시지 표시
+    setTimeout(function(){
+      var msg = document.getElementById('msg');
+      msg.textContent = '제출되었습니다 — 감사합니다! (폼 서비스에 따라 실제 알림은 이메일로 도착합니다)';
+    }, 300);
+  });
+  </script>
+</body>
+</html>
