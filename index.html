@@ -18,10 +18,14 @@
     </ul>
 
     <!-- 기본: Formspree 사용 (action에 실제 form id를 넣으세요) -->
-    <form id="signup" class="form" action="https://formspree.io/f/{your-form-id}" method="POST">
-      <label for="email" class="sr-only">이메일</label>
-      <input id="email" type="email" name="email" placeholder="you@example.com" required>
+    <form action="https://formspree.io/f/mqedwypd" method="POST">
+      <input type="text" name="name" placeholder="이름 (선택)">
+      <input type="email" name="_replyto" placeholder="you@example.com" required>
       <input type="hidden" name="_subject" value="New subscriber">
+      <!-- 선택: 전송 후 리다이렉트할 페이지 -->
+      <input type="hidden" name="_next" value="https://jaehochung1970.github.io/online-business-poc/thanks.html">
+      <!-- 스팸 방지(허니팟) -->
+      <input type="text" name="_gotcha" style="display:none">
       <button type="submit">뉴스레터/웨이트리스트 가입</button>
     </form>
 
